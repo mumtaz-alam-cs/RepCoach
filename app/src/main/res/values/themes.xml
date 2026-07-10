@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose draws everything; this platform theme just avoids an action bar flash at launch. -->
+    <style name="Theme.RepCoach" parent="android:Theme.Material.NoActionBar" />
+</resources>
